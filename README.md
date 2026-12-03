@@ -39,8 +39,10 @@ The final patient-level XGBoost model achieved the following evaluation results:
 - Streamlit
 - Matplotlib
 
+
 ## Project Structure
 
+```text
 readmitai/
 ├── data/
 │   └── README.md
@@ -61,6 +63,8 @@ readmitai/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
+```
+
 
 ## Installation and Setup
 
