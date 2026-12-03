@@ -16,18 +16,21 @@ The project also explores several machine learning algorithms:
 - Support Vector Machine (SVM)
 - XGBoost
 
+
 ## Model Performance
 
 The final patient-level XGBoost model achieved the following evaluation results:
 
 | Metric    | Score  |
+|:----------|-------:|
 | Accuracy  | 65.35% |
 | Precision | 17.12% |
 | Recall    | 60.31% |
 | F1-Score  | 26.66% |
 | ROC-AUC   | 0.6814 |
 
-*These results represent experimental model evaluation and do not establish clinical validity. Predictions should not be used as a substitute for professional medical judgment.*
+> **Note:** These results represent experimental model evaluation and do not establish clinical validity. Predictions should not be used as a substitute for professional medical judgment.
+
 
 ## Technologies Used
 
