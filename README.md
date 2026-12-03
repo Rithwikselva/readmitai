@@ -50,6 +50,9 @@ readmitai/
 ├── models/
 │   ├── preprocessor_simplified_final.pkl
 │   └── xgboost_simplified_final.pkl
+├── screenshots/
+│   ├── dashboard.png
+│   └── prediction.png
 ├── src/
 │   ├── predict.py
 │   └── train_balanced.py
